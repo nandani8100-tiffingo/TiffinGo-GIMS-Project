@@ -36,7 +36,7 @@ TiffinGo is a proposed food delivery brand focused on providing affordable, fres
 - Search Engine Optimization (SEO)
 - LinkedIn Marketing
 
-Campaign Goals
+## Campaign Goals
 
 - Increase brand awareness.
 - Generate potential customer leads.
@@ -44,10 +44,10 @@ Campaign Goals
 - Build brand credibility.
 - Encourage customer enquiries and orders.
 
-Project Scope
+## Project Scope
 
 This project covers market research, digital marketing strategy, social media campaign development, SEO planning, Google Ads, Meta Ads, creative development and campaign performance measurement.
 
-Conclusion
+## Conclusion
 
 The TiffinGo digital marketing campaign aims to establish a strong online presence and connect with potential customers through effective digital marketing strategies.
