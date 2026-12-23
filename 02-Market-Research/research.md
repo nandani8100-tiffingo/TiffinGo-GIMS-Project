@@ -36,7 +36,7 @@ Compare:
 - Online ordering
 - Referral offers
 
-6. Market Segmentation
+##6. Market Segmentation
 
 Demographic Segmentation
 
@@ -57,7 +57,7 @@ Behavioural Segmentation
 - Customers who prefer online ordering
 - Customers interested in monthly subscriptions
 
-7. Customer Pain Points
+##7. Customer Pain Points
 
 - High food delivery costs
 - Inconsistent food quality
@@ -65,7 +65,7 @@ Behavioural Segmentation
 - Lack of convenient daily meal subscriptions
 - Concerns about hygiene and delivery reliability
 
-8. Competitor Comparison Framework
+## 8.Competitor Comparison Framework
 
 Competitor| Business Model| Comparison Area
 Swiggy| Food delivery platform| Convenience and variety
@@ -74,7 +74,7 @@ Local Tiffin Services| Subscription-based meals| Affordability and home-style fo
 
 Note: Actual competitor pricing, customer ratings and service quality should be collected and verified before drawing conclusions.
 
-9. Identified Market Gaps
+## 9. Identified Market Gaps
 
 - Demand for affordable daily meal solutions.
 - Opportunity for monthly tiffin subscriptions.
@@ -82,10 +82,10 @@ Note: Actual competitor pricing, customer ratings and service quality should be 
 - Opportunity to build customer trust through social media.
 - Scope for personalised meal packages.
 
-10. Marketing Implications
+## 10. Marketing Implications
 
 TiffinGo can focus on affordability, food hygiene, home-style meals and convenient ordering. Social media marketing, local SEO, Google Ads and targeted Meta Ads can help the brand reach potential customers.
 
-11. Research Limitations
+## 11. Research Limitations
 
 This research framework is based on proposed customer segments and market opportunities. Actual customer preferences and market demand must be validated through surveys and competitor research.
