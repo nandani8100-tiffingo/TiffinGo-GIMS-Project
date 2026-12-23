@@ -36,7 +36,7 @@ Compare:
 - Online ordering
 - Referral offers
 
-##6. Market Segmentation
+## 6. Market Segmentation
 
 Demographic Segmentation
 
@@ -57,7 +57,7 @@ Behavioural Segmentation
 - Customers who prefer online ordering
 - Customers interested in monthly subscriptions
 
-##7. Customer Pain Points
+## 7. Customer Pain Points
 
 - High food delivery costs
 - Inconsistent food quality
