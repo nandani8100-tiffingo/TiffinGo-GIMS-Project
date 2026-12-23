@@ -36,7 +36,56 @@ Compare:
 - Online ordering
 - Referral offers
 
-## 6. Conclusion
-Market research will help TiffinGo
-develop suitable marketing strategies
-and understand customer expectations.
+6. Market Segmentation
+
+Demographic Segmentation
+
+- Age group: 18–35 years
+- Students and working professionals
+- Budget-conscious customers
+
+Geographic Segmentation
+
+- College campuses
+- Hostels and PG accommodations
+- Residential areas and office locations
+
+Behavioural Segmentation
+
+- Customers who prefer daily meal services
+- Customers looking for affordable food
+- Customers who prefer online ordering
+- Customers interested in monthly subscriptions
+
+7. Customer Pain Points
+
+- High food delivery costs
+- Inconsistent food quality
+- Limited affordable healthy meal options
+- Lack of convenient daily meal subscriptions
+- Concerns about hygiene and delivery reliability
+
+8. Competitor Comparison Framework
+
+Competitor| Business Model| Comparison Area
+Swiggy| Food delivery platform| Convenience and variety
+Zomato| Food delivery platform| Restaurant choices and delivery
+Local Tiffin Services| Subscription-based meals| Affordability and home-style food
+
+Note: Actual competitor pricing, customer ratings and service quality should be collected and verified before drawing conclusions.
+
+9. Identified Market Gaps
+
+- Demand for affordable daily meal solutions.
+- Opportunity for monthly tiffin subscriptions.
+- Need for convenient ordering options.
+- Opportunity to build customer trust through social media.
+- Scope for personalised meal packages.
+
+10. Marketing Implications
+
+TiffinGo can focus on affordability, food hygiene, home-style meals and convenient ordering. Social media marketing, local SEO, Google Ads and targeted Meta Ads can help the brand reach potential customers.
+
+11. Research Limitations
+
+This research framework is based on proposed customer segments and market opportunities. Actual customer preferences and market demand must be validated through surveys and competitor research.
