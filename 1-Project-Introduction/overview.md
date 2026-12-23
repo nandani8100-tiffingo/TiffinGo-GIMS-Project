@@ -10,25 +10,25 @@ strategies for a proposed tiffin delivery brand.
 - Customer engagement
 - Online visibility
 - Customer acquisition
-About TiffinGo
+## About TiffinGo
 
 TiffinGo is a proposed food delivery brand focused on providing affordable, fresh, hygienic and home-style meals to students and working professionals.
 
-Products and Services
+## Products and Services
 
 - Daily meal services
 - Affordable lunch and dinner options
 - Monthly tiffin subscriptions
 - Convenient food delivery
 
-Target Audience
+## Target Audience
 
 - College students
 - Working professionals
 - Students living in hostels and PGs
 - People living away from their families
 
-Digital Marketing Platforms
+## Digital Marketing Platforms
 
 - Instagram Marketing
 - Facebook Marketing
